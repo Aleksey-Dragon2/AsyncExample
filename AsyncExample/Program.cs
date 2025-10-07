@@ -6,8 +6,8 @@
         {
             Console.WriteLine("Start ProcessData");
             Data.ProcessData("File1");
-            Data.ProcessData("File1");
-            Data.ProcessData("File1");
+            Data.ProcessData("File2");
+            Data.ProcessData("File3");
             Console.WriteLine("End ProcessData");
             // Методы выполняются поочередно, займет не менее 9-ти секунд.
             Console.WriteLine();
